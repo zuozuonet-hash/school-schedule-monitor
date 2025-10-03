@@ -1,0 +1,215 @@
+/* --- Global Styles --- */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f4f7f9;
+  color: #333;
+  margin: 0;
+  color-scheme: light;
+}
+
+/* --- Page Layout (Monitor Optimized) --- */
+.page-container {
+  max-width: 1800px;
+  width: 98%;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.page-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.nav-link {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+.nav-link:hover {
+  background-color: #2980b9;
+}
+
+/* --- Date Selector Styles --- */
+.date-selector-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: #fff;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  margin-bottom: 1rem;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.date-picker-wrapper input[type="date"] {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.4rem;
+  font-size: 1rem;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+.date-nav-button {
+  padding: 0.6rem 1rem;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, box-shadow 0.2s;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.05);
+}
+.date-nav-button:hover {
+  background-color: #dee2e6;
+}
+
+/* --- Form Styles --- */
+.form-section {
+  background-color: #fff;
+  padding: 1.2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  margin-bottom: 1rem;
+}
+.form-section h2 {
+  margin-top: 0; margin-bottom: 0.8rem; font-size: 1.2rem;
+  color: #333; border-bottom: 1px solid #eee; padding-bottom: 0.5rem;
+}
+.form-section div { margin-bottom: 0.8rem; }
+.form-section label {
+  display: block; font-weight: 600; margin-bottom: 0.4rem; color: #555;
+}
+input[type="text"], textarea, select {
+  width: 100%; padding: 0.6rem; border: 1px solid #ccc;
+  border-radius: 4px; box-sizing: border-box; font-size: 0.95rem;
+}
+textarea { min-height: 60px; }
+.form-section button[type="submit"] {
+  width: 100%; padding: 0.7rem; background-color: #2ecc71; color: white;
+  border: none; border-radius: 5px; font-size: 1rem; font-weight: 600;
+  cursor: pointer;
+}
+.form-section button[type="submit"]:hover { background-color: #27ae60; }
+
+/* --- Dashboard Styles --- */
+.dashboard-container { display: flex; flex-direction: column; gap: 1rem; }
+.dashboard-section {
+  background-color: #fff; padding: 1.2rem; border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.dashboard-section h2 {
+  margin-top: 0; margin-bottom: 0.8rem; font-size: 1.5rem; color: #333;
+  border-bottom: 2px solid #eee; padding-bottom: 0.6rem;
+}
+.no-data-message {
+  color: #777;
+  font-style: italic;
+  padding: 1.5rem 0;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* --- Events Table Styles --- */
+.events-table { width: 100%; border-collapse: collapse; }
+.events-table td { padding: 0.8rem; border-bottom: 1px solid #ddd; }
+.events-table .event-name { font-weight: bold; width: 30%; }
+.events-table .event-details { width: 60%; }
+.events-table .event-delete { text-align: right; }
+
+/* --- Status Grid (NEW) --- */
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+.status-card {
+  background-color: #fdfdfd;
+  border: 1px solid #eee;
+  border-left: 5px solid #ccc; /* Default border color */
+  border-radius: 6px;
+  padding: 1rem;
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+.status-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+.status-card-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+.status-text {
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  background-color: #eee;
+}
+.teacher-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.status-details {
+  margin: 0;
+  min-height: 1.5em; /* Ensure consistent height even if empty */
+  color: #555;
+}
+.card-delete-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+/* --- Header & Clock Styles --- */
+.live-header {
+  font-size: 4rem;
+  font-weight: 700; color: #2c3e50; text-align: center; margin: 0;
+}
+.live-header .time {
+  font-size: 3.5rem;
+  font-weight: 400; margin-left: 2rem; color: #34495e;
+}
+
+/* --- Status & Delete Button Styles --- */
+.status-trip { color: #fff; background-color: #3498db !important; }
+.status-off { color: #fff; background-color: #e74c3c !important; }
+.status-card.status-trip { border-left-color: #3498db; }
+.status-card.status-off { border-left-color: #e74c3c; }
+
+.delete-button {
+  padding: 0.4rem 0.8rem; background-color: #e74c3c; color: white;
+  border: none; border-radius: 5px; cursor: pointer;
+  transition: background-color 0.3s;
+}
+.delete-button:hover { background-color: #c0392b; }
+
